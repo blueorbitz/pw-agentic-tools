@@ -9,7 +9,7 @@
       {
         "type": "command",
         "matcher": "view|bash|powershell|grep",
-        "bash": "bash \"${COPILOT_PLUGIN_ROOT}/hooks/scripts/block-env.sh\"",
+        "bash": "bash \"/Users/pakwai.choong/Documents/ScorRepo/pw-agentic-tools/hooks/scripts/block-env.sh\"",
         "powershell": "& \"$env:COPILOT_PLUGIN_ROOT/hooks/scripts/block-env.ps1\"",
         "cwd": ".",
         "timeoutSec": 5,
