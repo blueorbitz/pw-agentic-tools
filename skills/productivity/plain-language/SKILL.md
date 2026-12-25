@@ -1,6 +1,7 @@
 ---
 name: plain-language
 description: Explain topics and plans in plain language for readers without technical background.
+disable-model-invocation: true
 ---
 
 # Explain it in plain language

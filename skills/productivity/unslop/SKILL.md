@@ -1,6 +1,7 @@
 ---
 name: unslop
 description: Cut AI tells from prose. Must always apply to prose, never code.
+disable-model-invocation: true
 ---
 
 # Unslop
